@@ -1,0 +1,23 @@
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[ERROR] Unable to build website for locale ja.
+[ERROR] Error: Docusaurus found broken links!
+
+Please check the pages of your site in the list below, and make sure you don't reference any path that does not exist.
+Note: it's possible to ignore broken links with the 'onBrokenLinks' Docusaurus configuration, and let the build pass.
+
+Exhaustive list of all broken links found:
+
+- On source page path = /26f875d85cbed85e57a40aaa3de347ede3c2432a/docs/exercise/basis-of-web/:
+   -> linking to ../browser-apps/constant/#%E5%8F%82%E7%85%A7 (resolved as: /26f875d85cbed85e57a40aaa3de347ede3c2432a/docs/exercise/browser-apps/constant/)
+
+    at throwError (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/logger/lib/index.js:76:11)
+    at handleBrokenLinks (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/core/lib/server/brokenLinks.js:153:47)
+    at async buildLocale (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/core/lib/commands/build.js:186:5)
+    at async tryToBuildLocale (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/core/lib/commands/build.js:41:20)
+    at async mapAsyncSequential (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/utils/lib/jsUtils.js:34:24)
+    at async Command.build (/home/runner/work/utcode-learn-archive.github.io/utcode-learn-archive.github.io/source/node_modules/@docusaurus/core/lib/commands/build.js:76:21)
